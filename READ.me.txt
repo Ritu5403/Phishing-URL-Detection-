@@ -1,0 +1,27 @@
+# Phishing Attack Simulation and Detection
+
+## Objective
+To simulate a phishing attack scenario and detect phishing URLs using a Python-based rule detection system.
+
+## Tools Used
+- Python
+- HTML
+- Regular Expressions
+
+## Project Structure
+- phishing_page/login.html → Fake login page (simulation)
+- detector/phishing_detector.py → Phishing detection script
+- dataset/ → Placeholder for future datasets
+
+## Detection Logic
+The script checks:
+- IP address in URL
+- @ symbol
+- Long URLs
+- Suspicious keywords (login, bank, update, secure)
+
+## Sample Output
+⚠️ Phishing Website Detected
+
+## Conclusion
+This project demonstrates how phishing attacks can be simulated ethically and how basic rule-based techniques can identify malicious URLs.
